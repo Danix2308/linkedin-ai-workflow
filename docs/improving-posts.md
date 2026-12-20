@@ -29,7 +29,7 @@ Recomputed after every measurement:
 - **Outlier multiple** = the post's value divided by the account's median for that metric over the
   last 20 posts. Above 3 is a signal. Below 1.5 is a normal day and teaches nothing.
 - Top five and bottom five side by side, by rung.
-- What separates top from bottom, checked in this order: hook pattern, pain or topic, format,
+- What separates top from bottom, checked in this order: hook pattern, pain or topic, tone, format,
   length, whether early comments got replies. Day and time are checked last.
 - Competitor and peer outliers from [research](research.md).
 

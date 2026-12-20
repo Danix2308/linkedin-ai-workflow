@@ -26,7 +26,7 @@ flowchart LR
   D -->|research| R[Find outlier posts<br/>and trends]
   D -->|post| P[Write post as a<br/>registered test]
   R --> P
-  P --> C[Checks: truth, voice,<br/>humanizer, limits]
+  P --> C[Checks: truth, plain wording,<br/>limits]
   C --> L[Publish + add row<br/>to tracker]
   L --> M[Measure at 24 h<br/>and 7 days]
   M --> B[Scoreboard:<br/>what beat the median]
@@ -40,7 +40,7 @@ flowchart LR
 3. **Research.** It looks for posts that beat their author's usual numbers, and for trends among the
    target buyers. See [docs/research.md](docs/research.md).
 4. **Write.** Each post is tied to one belief being tested. See [docs/writing-posts.md](docs/writing-posts.md).
-5. **Check.** Truth, voice, limits. A post that fails a hard rule is not published.
+5. **Check.** Truth, plain human wording, limits. A post that fails a hard rule is not published.
    See [docs/agent-rules.md](docs/agent-rules.md).
 6. **Record.** One row per post in the tracker. See [docs/tracker-sheet.md](docs/tracker-sheet.md).
 7. **Measure and learn.** Numbers at 24 hours and 7 days, a scoreboard, and a weekly review that
@@ -51,7 +51,7 @@ flowchart LR
 The owner does not approve posts. The owner can:
 
 - drop ideas, links or styles into the **Idea inbox** tab ("look at this style"),
-- fill in and update [templates/voice.md](templates/voice.md), especially the list of real proof,
+- keep [templates/brief.md](templates/brief.md) current: the buyer, the offer and the list of real proof,
 - read the daily digest and the lessons log,
 - stop everything with the kill switch.
 
@@ -65,7 +65,7 @@ The owner does not approve posts. The owner can:
 | [docs/research.md](docs/research.md) | How examples and trends are found |
 | [docs/tracker-sheet.md](docs/tracker-sheet.md) | The Google Sheet: tabs and columns |
 | [docs/agent-rules.md](docs/agent-rules.md) | What the agent may do alone, hard rules, kill switch |
-| [templates/](templates/) | Voice profile, experiment card, tracker tab headers |
+| [templates/](templates/) | Business brief, experiment card, tracker tab headers |
 | [logs/](logs/) | Growth log and lessons log the agent rereads every run |
 | [.claude/skills/](.claude/skills/) | Claude Code skills: write a post, run the review |
 
@@ -88,4 +88,4 @@ Ideas adapted, with thanks, from:
   ([video](https://www.youtube.com/watch?v=9gZXj1dqp40)).
 - [nategoldai/instagram-agent](https://github.com/nategoldai/instagram-agent) and
   [Jakeschincariol/linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill)
-  (MIT): outlier ranking against an account's own median, the voice file, the no-fabrication rule.
+  (MIT): outlier ranking against an account's own median and the no-fabrication rule.

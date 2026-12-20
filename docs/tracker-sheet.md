@@ -19,7 +19,7 @@ tab are in [templates/tracker/](../templates/tracker/) as CSV files; import them
 | Group | Columns |
 |---|---|
 | Identity | Post ID (`YYYY-MM-DD-slug`), Status, Published at, Post URL |
-| What it is | Experiment ID, Rung, Pain, Hook pattern, Hook text, Format, Length, Type (proof / opinion / teach / story / offer), Source or idea |
+| What it is | Experiment ID, Rung, Pain, Hook pattern, Hook text, Tone, Format, Length, Type (proof / opinion / teach / story / offer), Source or idea |
 | 24 hours | Impressions, Reactions, Comments, Reposts, Profile views, Link clicks, New followers |
 | 7 days | Impressions, Reactions, Comments, Reposts, Link clicks, Meetings booked |
 | Judgement | Outlier multiple, Result (supported / weakened / refuted / inconclusive), Note |

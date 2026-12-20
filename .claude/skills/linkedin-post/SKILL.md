@@ -8,15 +8,16 @@ description: Write one LinkedIn post as a registered test toward booked meetings
 Follow [docs/writing-posts.md](../../../docs/writing-posts.md) and
 [docs/agent-rules.md](../../../docs/agent-rules.md). In short:
 
-1. Read `voice.md` (ask for it if missing; never invent a voice), the scoreboard and
+1. Read `brief.md` (ask for the missing facts; never invent them), the scoreboard and
    `logs/LESSONS.md`.
 2. Fill an experiment card from `templates/experiment-card.md`. No card, no post.
 3. Get one specific true thing. If the idea is thin, ask once: what happened, to whom, what it cost
    or returned.
 4. Write three hooks from three different patterns. Drop the weak ones and say why.
-5. Write the post on the strongest hook: one idea, one pain, numbers over adjectives.
+5. Write the post on the strongest hook, in the tone the test calls for: one idea, one pain,
+   numbers over adjectives.
 6. Humanize it, then run every hard rule. Any `{{...}}` left means status `Blocked`.
-7. Output the post in a fenced block, then a receipt: experiment ID, rung, hook pattern, length,
+7. Output the post in a fenced block, then a receipt: experiment ID, rung, hook pattern, tone, length,
    checks passed or failed.
 8. Add the row to the Posts tab (or print the CSV row if the sheet is not connected).
 

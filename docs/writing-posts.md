@@ -2,8 +2,8 @@
 
 ## Before writing
 
-1. Read `voice.md`: how the owner talks, who the buyer is, what is off limits, and the list of real
-   proof.
+1. Read `brief.md`: the business, who the buyer is and how the buyer talks, what is off limits, and
+   the list of real proof.
 2. Read the scoreboard and `logs/LESSONS.md`. The account's own evidence outranks every rule below.
 3. Pick the belief this post tests and fill an [experiment card](../templates/experiment-card.md)
    **before** writing. No card, no post.
@@ -29,7 +29,8 @@ Close     One specific question or one instruction. Never both.
 2. **Remove the weak ones.** A hook is weak if it opens with a greeting, announces the topic, has
    nothing concrete in it, or could have been written by anyone. Text checks can remove bad hooks.
    They cannot tell which of two decent hooks will win; only the tracker can.
-3. **Write the post on the strongest hook.** Plain language, the way the owner talks.
+3. **Write the post on the strongest hook.** Plain language, in the tone this test calls for
+   (see Tone below).
 4. **Humanize.** Remove stock AI phrasing, "it's not X, it's Y" constructions, groups of three,
    one-word rhetorical questions and dashes used as punctuation. Vary sentence length.
 5. **Run the hard checks** in [agent-rules.md](agent-rules.md).
@@ -47,6 +48,22 @@ Close     One specific question or one instruction. Never both.
 - **No engagement bait.** No "Thoughts?", "Agree?", "Comment YES".
 - **Teach or show before selling.** Offer posts are the minority.
 - **Credit sources.** Copy the pattern of a post that worked, never its words.
+
+## Tone
+
+The posts are not modeled on the owner's personal writing style. Tone is a variable the agent
+tests, and the tracker decides which one wins with the buyers. Each post records one tone:
+
+| Tone | What it sounds like |
+|---|---|
+| Plain operator | Someone who has done the work, short sentences, no jargon |
+| Analytical | Numbers, method, what was measured and how |
+| Story | A scene, a person, a cost |
+| Blunt opinion | A position stated without hedging |
+| Teacher | Step by step, one thing the reader can do today |
+
+Whatever the tone, the wording is the buyer's: their words for the pain, from `brief.md` and from
+research. Test one tone against another only when everything else in the post is held the same.
 
 ## Starting defaults (to be tested, not trusted)
 

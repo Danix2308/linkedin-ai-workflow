@@ -33,5 +33,5 @@ clicks per week, meetings per month. Without a baseline nothing can be called an
 
 ## Who the posts are for
 
-Defined in [templates/voice.md](../templates/voice.md): the business, the offer, the buyer and the
+Defined in [templates/brief.md](../templates/brief.md): the business, the offer, the buyer and the
 pains the buyer already feels. One pain per post.
