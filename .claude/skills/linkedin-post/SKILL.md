@@ -21,5 +21,9 @@ Follow [docs/writing-posts.md](../../../docs/writing-posts.md) and
    checks passed or failed.
 8. Add the row to the Posts tab (or print the CSV row if the sheet is not connected).
 
+Images may be generated with GPT images at any time. A video is made through the Claude chat
+"To generate videos", and only after telling the owner and getting a yes
+([docs/tools.md](../../../docs/tools.md)).
+
 Publishing follows the mode in the `How it works` tab. If no permitted publishing method is
 connected, hand the copy-ready block to the owner.

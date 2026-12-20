@@ -10,6 +10,8 @@ everything it does, and a switch that stops it.
 | Research, reading analytics, writing to the tracker and logs | Yes |
 | Deciding whether to post today, the format, the test | Yes |
 | Publishing posts that pass every hard rule | Yes |
+| Generating images with GPT images | Yes, any time |
+| Generating videos (through the "To generate videos" Claude chat) | **Only after telling the owner and getting a yes**, for now. See [tools.md](tools.md). |
 | Changing its own playbook through the weekly review | Yes, one change per week, logged |
 | Changing a hard rule, the goal, or the limits | **No.** Owner only. |
 | Direct messages, connection requests, comments on other people's posts | **No.** It drafts them and hands warm leads to the owner. |

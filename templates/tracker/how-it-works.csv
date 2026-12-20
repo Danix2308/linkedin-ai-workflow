@@ -3,3 +3,5 @@ agent,running,,
 posts per week ceiling,,,
 booking link placement,first comment,,starting default
 banned topics,,,
+images,generate freely,,GPT images
+video,ask first,,owner must OK each video before it is built

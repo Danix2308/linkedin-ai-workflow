@@ -83,4 +83,6 @@ and each one is a candidate for an early test.
 ## Formats
 
 Text, document carousel, image, short video. The format is chosen by the experiment, not by habit.
+Images can be generated at any time; a video needs the owner's OK before it is built
+(see [tools.md](tools.md)).
 Record the format in the tracker so formats can be compared.

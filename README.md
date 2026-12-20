@@ -48,10 +48,11 @@ flowchart LR
 
 ## The owner's role
 
-The owner does not approve posts. The owner can:
+The owner does not approve posts. The one exception, for now, is video. The owner can:
 
 - drop ideas, links or styles into the **Idea inbox** tab ("look at this style"),
 - keep [templates/brief.md](templates/brief.md) current: the buyer, the offer and the list of real proof,
+- answer yes or no when the agent wants to build a video (for now it must ask first),
 - read the daily digest and the lessons log,
 - stop everything with the kill switch.
 
@@ -64,6 +65,7 @@ The owner does not approve posts. The owner can:
 | [docs/improving-posts.md](docs/improving-posts.md) | How results change the next posts |
 | [docs/research.md](docs/research.md) | How examples and trends are found |
 | [docs/tracker-sheet.md](docs/tracker-sheet.md) | The Google Sheet: tabs and columns |
+| [docs/tools.md](docs/tools.md) | Image and video generation, and the tell-me-first rule for videos |
 | [docs/agent-rules.md](docs/agent-rules.md) | What the agent may do alone, hard rules, kill switch |
 | [templates/](templates/) | Business brief, experiment card, tracker tab headers |
 | [logs/](logs/) | Growth log and lessons log the agent rereads every run |
